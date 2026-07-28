@@ -141,9 +141,9 @@ Technologies:
 
 ## Contact
 
-GitHub:** https://github.com/liderwally**
-Portfolio: **https://liderwally/github.io/portfolio**
-Email: **wawakowero11@gmail.com**
+GitHub: https://github.com/liderwally
+Portfolio: https://liderwally/github.io/portfolio
+Email: wawakowero11@gmail.com
 
 
 ---
