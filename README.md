@@ -109,9 +109,15 @@ Technologies:
 
 ## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=liderwally\&show_icons=true\&theme=tokyonight)
+## GitHub Statistics
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=liderwally\&layout=compact\&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=liderwally&show_icons=true&hide_border=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=liderwally&layout=compact&hide_border=true&theme=tokyonight" />
+</p>
 
 ---
 
