@@ -61,6 +61,14 @@ Technologies:
 `LVGL` `C` `Linux` `Buildroot`
 
 ---
+## LoPa: 
+
+A local personal assistant AI (LLM) integrated with speech for improved communication.
+
+Technologies:
+`Python` `LLM` `TTS`
+
+---
 
 ## WalPulse Bus
 
@@ -68,6 +76,15 @@ A custom communication bus designed for embedded systems, combining high-speed p
 
 Technologies:
 `ESP32` `C++` `Protocol Design`
+
+---
+
+## Carbon Monitoring System
+
+Designed a system to monitor carbon emissions from vehicles and small combustion engines.
+
+Technologies:
+`ESP32` `Wi-Fi` `C++` `SQLite` `PHP`
 
 ---
 
@@ -89,9 +106,12 @@ Technologies:
 
 ---
 
-## Tanzania 3D Globe Visualization
+## Automatic Power Shedding
 
 An interactive geographic visualization system built using Three.js and ThreeGlobe, featuring regional boundaries and custom geographic data rendering.
+Used to monitor power consumption and automate power balancing between specified regions
+This system is capable to manage regions based on revenue, power requirement as well as available power supply.
+
 
 Technologies:
 `JavaScript` `Three.js` `ThreeGlobe`
@@ -104,20 +124,6 @@ A network management platform for hotspot authentication, user policies, voucher
 
 Technologies:
 `Python` `SQL` `Networking` `REST API`
-
----
-
-## GitHub Statistics
-
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=liderwally&show_icons=true&hide_border=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=liderwally&layout=compact&hide_border=true&theme=tokyonight" />
-</p>
 
 ---
 
@@ -135,7 +141,10 @@ Technologies:
 
 ## Contact
 
-GitHub: https://github.com/liderwally
+GitHub:** https://github.com/liderwally**
+Portfolio: **https://liderwally/github.io/portfolio**
+Email: **wawakowero11@gmail.com**
+
 
 ---
 
