@@ -1,4 +1,4 @@
-# Hi, I'm Lider Wally
+# Hi, I'm Walidi Waziri 
 
 ### Electronics Engineer | Embedded Systems Developer | IoT Enthusiast
 
