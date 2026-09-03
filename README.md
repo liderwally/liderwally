@@ -53,14 +53,24 @@ I enjoy building technology that connects electronics, embedded systems, network
 
 # Featured Projects
 
-## WalOS
+## PowerShed
 
-A lightweight embedded operating environment built around LVGL for embedded Linux devices, featuring an application launcher, theme engine, and modular application architecture.
+An interactive geographic visualization system built using Three.js and ThreeGlobe, featuring regional boundaries and custom geographic data rendering.
+Used to monitor power consumption and automate power balancing between specified regions
+This system is capable to manage regions based on revenue, power requirement as well as available power supply.
 
-Technologies:
-`LVGL` `C` `Linux` `Buildroot`
+`Javascript` `C` `Python` `MQTT` `Embedded` `MySQL`  
 
 ---
+## SmartKiosk 
+
+A Media Kiosk app that allows anyone with unused  android tv to use it as a kiosk banner. 
+The system is intelligently able to present and loop a variety of file formats like pictures, ppt, pdf and even mp4 as an ad
+
+`Javascript` 
+
+---
+
 ## LoPa: 
 
 A local personal assistant AI (LLM) integrated with speech for improved communication.
@@ -73,7 +83,7 @@ Technologies:
 ## WalPulse Bus
 
 A custom communication bus designed for embedded systems, combining high-speed parallel data transfer with I²C-based control communication.
-
+- In development
 Technologies:
 `ESP32` `C++` `Protocol Design`
 
@@ -97,27 +107,6 @@ Technologies:
 
 ---
 
-## ESP32 Multi-Room Audio System
-
-An experimental synchronized wireless audio platform designed for multiple ESP32 speakers using Wi-Fi communication.
-
-Technologies:
-`ESP32` `UDP` `Wi-Fi` `Audio Streaming`
-
----
-
-## Automatic Power Shedding
-
-An interactive geographic visualization system built using Three.js and ThreeGlobe, featuring regional boundaries and custom geographic data rendering.
-Used to monitor power consumption and automate power balancing between specified regions
-This system is capable to manage regions based on revenue, power requirement as well as available power supply.
-
-
-Technologies:
-`JavaScript` `Three.js` `ThreeGlobe`
-
----
-
 ## Wi-Fi Access Management Platform
 
 A network management platform for hotspot authentication, user policies, voucher management, and database-driven access control.
@@ -131,11 +120,12 @@ Technologies:
 
 * Embedded Linux
 * IoT Systems
-* PCB Design
+* PCB Design - EM Compliance
 * Wireless Communication
 * Computer Vision
 * Network Engineering
 * 3D Data Visualization
+* Agentic AI
 
 ---
 
